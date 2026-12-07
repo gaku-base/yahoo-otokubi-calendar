@@ -14,4 +14,17 @@ ev=c.eventsFor('2026-08-22',{campaigns:[{title:'ヤフショ感謝デー',dates:
 ev=c.eventsFor('2026-09-01',{campaigns:[]});const fd=ev.find(x=>x.title==='ファーストデイ');assert(fd);assert.equal(fd.rate,3);assert.equal(fd.rate_label,'+3%');
 ev=c.eventsFor('2026-11-01',{campaigns:[{title:'Brand Week',dates:['2026-11-01'],rate_label:'最大25%',is_total:true}]});assert(!ev.some(x=>x.title==='ファーストデイ'));
 assert.deepEqual(c.bonusCapInfo(10,{}),{known:true,cap:10000,source:'legacy'});assert.deepEqual(c.bonusCapInfo(5,{}),{known:true,cap:5000,source:'legacy'});assert.deepEqual(c.bonusCapInfo(9,{}),{known:false,cap:null,source:'unknown'});assert.deepEqual(c.bonusCapInfo(4,{}),{known:false,cap:null,source:'unknown'});assert.deepEqual(c.bonusCapInfo(9,{rate_caps:{'9':12000}}),{known:true,cap:12000,source:'official'});assert.deepEqual(c.bonusCapInfo(4,{rate_caps:{'4':4500}}),{known:true,cap:4500,source:'official'});
+
+const mobileSlug='mobilestation',mobileUrl='https://store.shopping.yahoo.co.jp/mobilestation/';
+for(const q of ['モバステ','モバイルステーション','Mobile Station',mobileSlug,mobileUrl,mobileUrl+'item.html']){
+  const matches=c.searchCatalog([],q);assert.equal(matches.length,1);assert.equal(matches[0].slug,mobileSlug);assert.equal(matches[0].id,-1);
+}
+const mobileCatalog=[['旧店舗名',mobileSlug]];
+assert.equal(c.searchCatalog(mobileCatalog,'モバステ').length,1);
+assert.equal(c.searchCatalog(mobileCatalog,'モバステ')[0].id,0);
+assert.equal(c.shopRate({status:'ok',offers:[[0,5]]},'モバステ',mobileCatalog).rate,5);
+assert.equal(c.shopRate({status:'ok',offers:[]},mobileUrl,[]).state,'not_found');
+assert.equal(c.shopRate({status:'partial',offers:[]},mobileUrl,[]).state,'uncertain');
+assert.equal(c.shopRate(null,mobileUrl,[]).state,'missing');
+assert.equal(c.searchCatalog([], '架空の店舗名').length,0);
 console.log('frontend core tests: PASS');
