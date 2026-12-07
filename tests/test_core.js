@@ -48,4 +48,14 @@ assert.equal(c.shopRate({status:'ok',offers:[[0,5]]},'じゃんぱら',janparaCa
 assert.equal(c.shopRate({status:'ok',offers:[]},janparaUrl,[]).state,'not_found');
 assert.equal(c.shopRate({status:'partial',offers:[]},janparaUrl,[]).state,'uncertain');
 assert.equal(c.shopRate(null,janparaUrl,[]).state,'missing');
+const chillUrl='https://store.shopping.yahoo.co.jp/k-create/';
+for(const q of ['ChillCamping STORE','Chill Camping','チルキャンピング','チルキャンピングストア','k-create',chillUrl,chillUrl+'info.html']){
+  const matches=c.searchCatalog([],q);assert.equal(matches.length,1);assert.equal(matches[0].slug,'k-create');assert.equal(matches[0].id,-1);
+}
+const chillCatalog=[['別表記','k-create']];
+assert.equal(c.searchCatalog(chillCatalog,'ChillCamping STORE').length,1);
+assert.equal(c.searchCatalog(chillCatalog,'ChillCamping STORE')[0].id,0);
+assert.equal(c.shopRate({status:'ok',offers:[[0,5]]},'チルキャンピング',chillCatalog).rate,5);
+assert.equal(c.shopRate({status:'ok',offers:[]},chillUrl,[]).state,'not_found');
+assert.equal(c.shopRate({status:'partial',offers:[]},chillUrl,[]).state,'uncertain');
 console.log('frontend core tests: PASS');
