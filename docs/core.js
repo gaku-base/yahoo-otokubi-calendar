@@ -2,10 +2,11 @@
   const KNOWN_ALIASES={
     'joshin':['Joshin','Joshin web','ジョーシン','上新電機','上新'],
     'yamada-denki':['ヤマダデンキ','ヤマダ電機','YAMADA','ヤマダデンキ Yahoo!店','ヤマダ電機 Yahoo!店'],
-    'mobilestation':['モバステ','モバイルステーション','Mobile Station','mobilestation','モバステ Yahoo!店']
+    'mobilestation':['モバステ','モバイルステーション','Mobile Station','mobilestation','モバステ Yahoo!店'],
+    'janpara':['じゃんぱら','ジャンパラ','janpara','じゃんぱら Yahoo!店']
   };
   // Verified storefronts, independent of BONUS+ participation. Never add offers here.
-  const VERIFIED_STORES=[['モバステ','mobilestation']];
+  const VERIFIED_STORES=[['モバステ','mobilestation'],['じゃんぱら Yahoo!店','janpara']];
   function norm(s){return(s||'').toLowerCase().normalize('NFKC').replace(/[\s\-_・･/／]+/g,'')}
   function slugFromInput(s){try{const u=new URL(s);if(u.hostname.toLowerCase()==='store.shopping.yahoo.co.jp')return u.pathname.split('/').filter(Boolean)[0]?.toLowerCase()||''}catch(e){}return''}
   function uniq(xs){const out=[],seen=new Set();for(const x of xs||[]){const v=String(x||'').trim(),k=norm(v);if(v&&k&&!seen.has(k)){seen.add(k);out.push(v)}}return out}

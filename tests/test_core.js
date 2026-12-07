@@ -37,4 +37,15 @@ assert.equal(c.bonusStatusLabel({state:'uncertain'},'モバステ'),'BONUS+ 判�
 assert.equal(c.bonusStatusLabel({state:'missing'},'モバステ'),'BONUS+ 未取得');
 assert.equal(c.bonusStatusLabel({state:'error'},'モバステ'),'BONUS+ 取得エラー');
 assert.equal(c.bonusStatusLabel(absent,''),'');
+const janparaUrl='https://store.shopping.yahoo.co.jp/janpara/';
+for(const q of ['じゃんぱら','ジャンパラ','janpara','じゃんぱら Yahoo!店',janparaUrl,janparaUrl+'item.html']){
+  const matches=c.searchCatalog([],q);assert.equal(matches.length,1);assert.equal(matches[0].slug,'janpara');assert.equal(matches[0].id,-1);
+}
+const janparaCatalog=[['別表記','janpara']];
+assert.equal(c.searchCatalog(janparaCatalog,'じゃんぱら').length,1);
+assert.equal(c.searchCatalog(janparaCatalog,'じゃんぱら')[0].id,0);
+assert.equal(c.shopRate({status:'ok',offers:[[0,5]]},'じゃんぱら',janparaCatalog).rate,5);
+assert.equal(c.shopRate({status:'ok',offers:[]},janparaUrl,[]).state,'not_found');
+assert.equal(c.shopRate({status:'partial',offers:[]},janparaUrl,[]).state,'uncertain');
+assert.equal(c.shopRate(null,janparaUrl,[]).state,'missing');
 console.log('frontend core tests: PASS');
