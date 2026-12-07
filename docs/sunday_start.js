@@ -38,7 +38,7 @@ function exportPngSunday(){
     const idx=offset+n-1,row=Math.floor(idx/7),col=idx%7,xx=p+col*cw,yy=top+42+row*ch;
     x.strokeRect(xx,yy,cw,ch);x.fillStyle='#171717';x.font='bold 23px sans-serif';x.fillText(String(n),xx+10,yy+30);
     const iso=`${y}-${String(m+1).padStart(2,'0')}-${String(n).padStart(2,'0')}`,rec=(bonus.days||[]).find(z=>z.date===iso),sr=srFor(rec),ev=eventsFor(iso);let lines=[];
-    if(sr.state==='match')lines.push(`BONUS+ +${fmtRate(sr.rate)}%${sr.quality==='partial'?' ?':''}`);else if(sr.state==='error')lines.push('取得エラー');else if(sr.state==='uncertain')lines.push('判定保留');else if(sr.state==='ambiguous')lines.push('候補複数');
+    if(sr.state==='match')lines.push(`BONUS+ +${fmtRate(sr.rate)}%${sr.quality==='partial'?' ?':''}`);else{const label=bonusStatusLabel(sr,shop);if(label)lines.push(label)}
     ev.slice(0,2).forEach(e=>lines.push(eventLabel(e)));x.font='bold 17px sans-serif';lines.forEach((t,j)=>x.fillText(t,xx+10,yy+58+j*24));
   }
   x.font='16px sans-serif';x.fillStyle='#666';x.fillText('日曜始まり / LYPプレミアム標準特典は表記省略 / Yahoo!ショッピング公式公開情報を参照',p,H-24);

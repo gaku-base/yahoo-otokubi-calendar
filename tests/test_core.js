@@ -27,4 +27,14 @@ assert.equal(c.shopRate({status:'ok',offers:[]},mobileUrl,[]).state,'not_found')
 assert.equal(c.shopRate({status:'partial',offers:[]},mobileUrl,[]).state,'uncertain');
 assert.equal(c.shopRate(null,mobileUrl,[]).state,'missing');
 assert.equal(c.searchCatalog([], '架空の店舗名').length,0);
+const absent={rate:0,state:'not_found'};
+assert.equal(c.guardBonusAbsence(absent,{selected:true,stale:false}).state,'not_found');
+assert.equal(c.guardBonusAbsence(absent,{selected:true,stale:true}).reason,'stale_data');
+assert.equal(c.guardBonusAbsence(absent,{selected:false,stale:false}).reason,'shop_not_selected');
+assert.equal(c.guardBonusAbsence({rate:5,state:'match'},{selected:true,stale:true}).state,'match');
+assert.equal(c.bonusStatusLabel(absent,'モバステ'),'BONUS+ 対象外');
+assert.equal(c.bonusStatusLabel({state:'uncertain'},'モバステ'),'BONUS+ 判定保留');
+assert.equal(c.bonusStatusLabel({state:'missing'},'モバステ'),'BONUS+ 未取得');
+assert.equal(c.bonusStatusLabel({state:'error'},'モバステ'),'BONUS+ 取得エラー');
+assert.equal(c.bonusStatusLabel(absent,''),'');
 console.log('frontend core tests: PASS');
