@@ -6,7 +6,7 @@
   "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
   "today_source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/",
   "today_marker_found": true,
-  "updated_at": "2026-10-22T23:35:01.518918+09:00",
+  "updated_at": "2026-12-08T13:27:41.198896+09:00",
   "campaigns": [
     {
       "title": "ボーナスストアPlus 優良ストアでさらに+3%",
@@ -16,31 +16,32 @@
       "is_total": false,
       "informational": false,
       "dates": [
-        "2026-10-02",
-        "2026-10-07",
-        "2026-10-16",
-        "2026-10-20",
-        "2026-10-27",
-        "2026-10-28",
-        "2026-11-03",
-        "2026-11-06",
-        "2026-11-10",
-        "2026-11-13",
-        "2026-11-17",
-        "2026-11-20",
         "2026-12-03",
         "2026-12-08",
         "2026-12-10",
         "2026-12-16",
         "2026-12-23",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-02",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-02",
+        "2027-02-04",
+        "2027-02-08",
+        "2027-02-17",
+        "2027-02-20",
+        "2027-02-24"
       ],
       "conditions": [
         "注文3,000円～ 付与上限5,000円相当 要エントリー 対象ストア限定",
         "注文3,000円～",
         "付与上限5,000円相当",
         "要エントリー",
-        "対象ストア限定"
+        "対象ストア限定",
+        "要エントリー 対象ストア限定 注文3,000円～ 付与上限5,000円相当"
       ],
       "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
       "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/bsplus/",
@@ -48,7 +49,8 @@
       "target_store_limited": true,
       "eligibility_rule": "preferred_bonus_store",
       "rankable": true,
-      "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/"
+      "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
+      "same_day_discovery": true
     },
     {
       "title": "ボーナスストアPlusでさらに+2%",
@@ -58,31 +60,32 @@
       "is_total": false,
       "informational": false,
       "dates": [
-        "2026-10-02",
-        "2026-10-07",
-        "2026-10-16",
-        "2026-10-20",
-        "2026-10-27",
-        "2026-10-28",
-        "2026-11-03",
-        "2026-11-06",
-        "2026-11-10",
-        "2026-11-13",
-        "2026-11-17",
-        "2026-11-20",
         "2026-12-03",
         "2026-12-08",
         "2026-12-10",
         "2026-12-16",
         "2026-12-23",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-02",
+        "2027-01-07",
+        "2027-01-09",
+        "2027-01-13",
+        "2027-01-20",
+        "2027-01-27",
+        "2027-02-02",
+        "2027-02-04",
+        "2027-02-08",
+        "2027-02-17",
+        "2027-02-20",
+        "2027-02-24"
       ],
       "conditions": [
         "注文3,000円～ 付与上限5,000円相当 要エントリー 対象ストア限定",
         "注文3,000円～",
         "付与上限5,000円相当",
         "要エントリー",
-        "対象ストア限定"
+        "対象ストア限定",
+        "要エントリー 対象ストア限定 注文3,000円～ 付与上限5,000円相当"
       ],
       "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
       "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/bsplus/",
@@ -90,7 +93,8 @@
       "target_store_limited": true,
       "eligibility_rule": "bonus_plus_member",
       "rankable": true,
-      "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/"
+      "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
+      "same_day_discovery": true
     },
     {
       "title": "ヤフショ感謝デー",
@@ -100,62 +104,20 @@
       "is_total": false,
       "informational": false,
       "dates": [
-        "2026-10-22",
-        "2026-11-11",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-22",
+        "2027-01-11",
+        "2027-01-22"
       ],
       "conditions": [
         "要エントリー シルバー+4%・ゴールド+5% 対象ストア限定 付与上限1000円相当"
       ],
-      "source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
       "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/pointrank/",
-      "period": "開催期間：2026/12/11 0:00～2026/12/11 23:59",
-      "target_store_limited": true,
-      "eligibility_rule": "campaign_target_store",
-      "rankable": true,
-      "same_day_discovery": true
-    },
-    {
-      "title": "5のつく日",
-      "rate": 4.0,
-      "rate_label": "+4%",
-      "is_max": false,
-      "is_total": false,
-      "informational": false,
-      "dates": [
-        "2026-10-25"
-      ],
-      "conditions": [
-        "要エントリー 指定支払い方法あり 付与上限2,000円相当"
-      ],
-      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
-      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/5day/",
       "entry_required": true,
-      "target_store_limited": false,
-      "eligibility_rule": "all",
-      "rankable": true
-    },
-    {
-      "title": "ボーナスストアPlusくじ",
-      "rate": null,
-      "rate_label": "最大1万円相当",
-      "is_max": true,
-      "is_total": false,
-      "informational": true,
-      "dates": [
-        "2026-10-26",
-        "2026-10-27",
-        "2026-10-28"
-      ],
-      "conditions": [
-        "対象ストア限定 1注文1,000円～69,999円"
-      ],
-      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
-      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/bsplus/",
-      "entry_required": false,
       "target_store_limited": true,
       "eligibility_rule": "campaign_target_store",
-      "rankable": false
+      "rankable": true
     },
     {
       "title": "プレミアムな日曜日",
@@ -165,15 +127,60 @@
       "is_total": false,
       "informational": false,
       "dates": [
-        "2026-11-08",
-        "2026-12-06"
+        "2026-12-13",
+        "2026-12-27",
+        "2027-01-03",
+        "2027-01-10",
+        "2027-01-17"
       ],
-      "conditions": [],
-      "source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
+      "conditions": [
+        "注文5,000円～ 付与上限3,000円相当 要エントリー 対象ストア限定"
+      ],
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
       "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/lypsunday/",
-      "period": "開催期間：2026/12/6 0:00～2026/12/6 23:59",
+      "entry_required": true,
       "target_store_limited": true,
       "eligibility_rule": "campaign_target_store",
+      "rankable": true
+    },
+    {
+      "title": "お歳暮・冬ギフトクーポン",
+      "rate": null,
+      "rate_label": "先着順",
+      "is_max": false,
+      "is_total": false,
+      "informational": true,
+      "dates": [
+        "2026-12-14"
+      ],
+      "conditions": [
+        "先着順 対象ストア限定"
+      ],
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
+      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
+      "entry_required": false,
+      "target_store_limited": true,
+      "eligibility_rule": "campaign_target_store",
+      "rankable": false
+    },
+    {
+      "title": "5のつく日",
+      "rate": 4.0,
+      "rate_label": "+4%",
+      "is_max": false,
+      "is_total": false,
+      "informational": false,
+      "dates": [
+        "2026-12-15"
+      ],
+      "conditions": [
+        "付与上限2,000円相当 指定支払い方法あり 要エントリー"
+      ],
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
+      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/5day/",
+      "entry_required": true,
+      "target_store_limited": false,
+      "eligibility_rule": "all",
       "rankable": true
     }
   ],
@@ -182,26 +189,26 @@
     "ok": true,
     "issues": [],
     "counts": {
-      "days": 39,
-      "ok": 39,
+      "days": 40,
+      "ok": 40,
       "partial": 0,
       "bad": 0,
       "campaigns": 6,
-      "stores": 210044,
-      "categories": 1950,
+      "stores": 253794,
+      "categories": 2000,
       "count_warnings": 0,
-      "campaign_dates": 25,
+      "campaign_dates": 29,
       "informational_campaigns": 1,
-      "today_campaigns": 1,
+      "today_campaigns": 2,
       "today_campaign_marker_found": true,
       "bonus_rate_caps": 2,
       "bonus_rate_cap_errors": 0,
-      "elapsed_seconds": 236.8,
+      "elapsed_seconds": 262.8,
       "concurrency": 6,
       "category_audit_issues": 0,
       "multi_rate_conflicts": 0,
-      "recovered_days": 0,
-      "recovery_attempts": 0
+      "recovered_days": 1,
+      "recovery_attempts": 2
     }
   }
 }
