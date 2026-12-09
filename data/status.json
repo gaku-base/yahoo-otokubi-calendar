@@ -1,36 +1,33 @@
 {
   "schema": 1,
   "version": "0.8.0",
-  "last_attempt_at": "2026-12-09T06:26:56.543614+09:00",
-  "last_attempt_ok": false,
-  "last_attempt_exit_code": 2,
-  "message": "最新更新失敗: Guide fetch/parser reported errors; Official campaign schedule source reported errors",
-  "issues": [
-    "Guide fetch/parser reported errors",
-    "Official campaign schedule source reported errors"
-  ],
+  "last_attempt_at": "2026-12-10T01:45:53.915245+09:00",
+  "last_attempt_ok": true,
+  "last_attempt_exit_code": 0,
+  "message": "更新成功",
+  "issues": [],
   "attempt_counts": {
     "days": 40,
     "ok": 40,
     "partial": 0,
     "bad": 0,
-    "campaigns": 6,
-    "stores": 253794,
+    "campaigns": 7,
+    "stores": 253705,
     "categories": 2000,
     "count_warnings": 0,
-    "campaign_dates": 29,
-    "informational_campaigns": 1,
-    "today_campaigns": 0,
-    "today_campaign_marker_found": false,
+    "campaign_dates": 31,
+    "informational_campaigns": 2,
+    "today_campaigns": 2,
+    "today_campaign_marker_found": true,
     "bonus_rate_caps": 2,
     "bonus_rate_cap_errors": 0,
-    "elapsed_seconds": 281.9,
+    "elapsed_seconds": 248.0,
     "concurrency": 6,
     "category_audit_issues": 0,
     "multi_rate_conflicts": 0,
-    "recovered_days": 2,
-    "recovery_attempts": 4
+    "recovered_days": 0,
+    "recovery_attempts": 0
   },
-  "attempt_source_updated_at": "2026-12-09T06:22:10.921037+09:00",
-  "last_good_updated_at": "2026-12-08T13:23:18.747588+09:00"
+  "attempt_source_updated_at": "2026-12-10T01:41:43.184649+09:00",
+  "last_good_updated_at": "2026-12-10T01:41:43.184649+09:00"
 }

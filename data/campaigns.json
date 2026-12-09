@@ -6,7 +6,7 @@
   "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
   "today_source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/",
   "today_marker_found": true,
-  "updated_at": "2026-12-08T13:27:41.198896+09:00",
+  "updated_at": "2026-12-10T01:45:50.748296+09:00",
   "campaigns": [
     {
       "title": "ボーナスストアPlus 優良ストアでさらに+3%",
@@ -131,7 +131,8 @@
         "2026-12-27",
         "2027-01-03",
         "2027-01-10",
-        "2027-01-17"
+        "2027-01-17",
+        "2027-01-24"
       ],
       "conditions": [
         "注文5,000円～ 付与上限3,000円相当 要エントリー 対象ストア限定"
@@ -182,6 +183,26 @@
       "target_store_limited": false,
       "eligibility_rule": "all",
       "rankable": true
+    },
+    {
+      "title": "クリスマス特集クーポン",
+      "rate": null,
+      "rate_label": "先着順",
+      "is_max": false,
+      "is_total": false,
+      "informational": true,
+      "dates": [
+        "2026-12-17"
+      ],
+      "conditions": [
+        "先着順 対象ストア限定"
+      ],
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
+      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
+      "entry_required": false,
+      "target_store_limited": true,
+      "eligibility_rule": "campaign_target_store",
+      "rankable": false
     }
   ],
   "errors": [],
@@ -193,22 +214,22 @@
       "ok": 40,
       "partial": 0,
       "bad": 0,
-      "campaigns": 6,
-      "stores": 253794,
+      "campaigns": 7,
+      "stores": 253705,
       "categories": 2000,
       "count_warnings": 0,
-      "campaign_dates": 29,
-      "informational_campaigns": 1,
+      "campaign_dates": 31,
+      "informational_campaigns": 2,
       "today_campaigns": 2,
       "today_campaign_marker_found": true,
       "bonus_rate_caps": 2,
       "bonus_rate_cap_errors": 0,
-      "elapsed_seconds": 262.8,
+      "elapsed_seconds": 248.0,
       "concurrency": 6,
       "category_audit_issues": 0,
       "multi_rate_conflicts": 0,
-      "recovered_days": 1,
-      "recovery_attempts": 2
+      "recovered_days": 0,
+      "recovery_attempts": 0
     }
   }
 }
