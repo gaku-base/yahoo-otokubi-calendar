@@ -6,7 +6,7 @@
   "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
   "today_source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/",
   "today_marker_found": true,
-  "updated_at": "2026-12-11T16:41:00.163346+09:00",
+  "updated_at": "2026-12-13T03:14:33.189705+09:00",
   "campaigns": [
     {
       "title": "ボーナスストアPlus 優良ストアでさらに+3%",
@@ -93,30 +93,6 @@
       "schedule_source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/"
     },
     {
-      "title": "ヤフショ感謝デー",
-      "rate": 5.0,
-      "rate_label": "最大+5%",
-      "is_max": true,
-      "is_total": false,
-      "informational": false,
-      "dates": [
-        "2026-12-11",
-        "2026-12-22",
-        "2027-01-11",
-        "2027-01-22"
-      ],
-      "conditions": [
-        "要エントリー シルバー+4%・ゴールド+5% 対象ストア限定 付与上限1000円相当"
-      ],
-      "source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
-      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/pointrank/",
-      "period": "開催期間：2027/1/22 0:00～2027/1/22 23:59",
-      "target_store_limited": true,
-      "eligibility_rule": "campaign_target_store",
-      "rankable": true,
-      "same_day_discovery": true
-    },
-    {
       "title": "プレミアムな日曜日",
       "rate": 5.0,
       "rate_label": "+5%",
@@ -132,14 +108,15 @@
         "2027-01-24"
       ],
       "conditions": [
-        "注文5,000円～ 付与上限3,000円相当 要エントリー 対象ストア限定"
+        "要エントリー 対象ストア限定 注文5,000円～ 付与上限3,000円相当"
       ],
-      "source": "https://shopping.yahoo.co.jp/promotion/campaign/dailybonus/calendar/",
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
       "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/lypsunday/",
-      "entry_required": true,
+      "period": "開催期間：2027/1/24 0:00～2027/1/24 23:59",
       "target_store_limited": true,
       "eligibility_rule": "campaign_target_store",
-      "rankable": true
+      "rankable": true,
+      "same_day_discovery": true
     },
     {
       "title": "お歳暮・冬ギフトクーポン",
@@ -209,7 +186,9 @@
       "is_total": true,
       "informational": false,
       "dates": [
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19",
+        "2026-12-20"
       ],
       "conditions": [
         "要エントリー 対象ストア限定 条件・付与上限あり"
@@ -220,6 +199,26 @@
       "target_store_limited": true,
       "eligibility_rule": "campaign_target_store",
       "rankable": false
+    },
+    {
+      "title": "ヤフショ感謝デー",
+      "rate": 5.0,
+      "rate_label": "最大+5%",
+      "is_max": true,
+      "is_total": false,
+      "informational": false,
+      "dates": [
+        "2026-12-22",
+        "2027-01-11",
+        "2027-01-22"
+      ],
+      "conditions": [],
+      "source": "https://shopping.yahoo.co.jp/promotion/campaign/guide/",
+      "source_url": "https://shopping.yahoo.co.jp/promotion/campaign/pointrank/",
+      "period": "開催期間：2027/1/22 0:00～2027/1/22 23:59",
+      "target_store_limited": true,
+      "eligibility_rule": "campaign_target_store",
+      "rankable": true
     }
   ],
   "errors": [],
@@ -232,16 +231,16 @@
       "partial": 0,
       "bad": 0,
       "campaigns": 8,
-      "stores": 253620,
+      "stores": 253596,
       "categories": 2000,
       "count_warnings": 0,
-      "campaign_dates": 32,
+      "campaign_dates": 33,
       "informational_campaigns": 2,
       "today_campaigns": 1,
       "today_campaign_marker_found": true,
       "bonus_rate_caps": 2,
       "bonus_rate_cap_errors": 0,
-      "elapsed_seconds": 251.3,
+      "elapsed_seconds": 230.0,
       "concurrency": 6,
       "category_audit_issues": 0,
       "multi_rate_conflicts": 0,
